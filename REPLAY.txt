@@ -1,0 +1,14 @@
+PASS closed cells 81 + two transition intervals, all angular orders
+PASS crossing 1 signed slope margins in millionths 3074 170
+PASS crossing 2 signed slope margins in millionths 525 43
+PASS half-wave 67192994449/50000000000000 134385988899/100000000000000
+PASS strict bounds in units of 1e-14 134385988898 134385988899
+REJECT false lower / half-wave lower
+REJECT false upper / half-wave upper
+REJECT short series / series remainder
+REJECT reversed slope / crossing derivative
+REJECT wrong pupil / half-wave lower
+REJECT wrong angular winner / high modes not excluded
+REJECT missing cell / partition gap
+REJECT indefinite matrix / negative pivot
+PASS exact replay, eight negative controls
